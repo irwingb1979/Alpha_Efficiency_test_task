@@ -1,0 +1,416 @@
+<!doctype html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link href="./output.css" rel="stylesheet">
+</head>
+
+<body>
+
+    <main class="flex-grow relative">
+        <section id="hero" class="relative overflow-hidden">
+            <!-- Header -->
+            <header class="relative">
+                <div class="container mx-auto flex items-center justify-between p-4">
+                    <!-- Logo -->
+                    <div class="flex items-center">
+                        <img src="images/logo.png" alt="Logo" class="h-10 w-auto">
+                    </div>
+                    <!-- Desktop Nav -->
+                    <nav class="hidden md:flex space-x-6">
+                        <a href="#">About Us</a>
+                        <a href="#">Book Online</a>
+                        <a href="#">Weight Loss Programs</a>
+                        <a href="#">Real Patient Stories</a>
+                        <a href="#">Locations</a>
+                        <a href="#">Blog</a>
+                        <a href="#">Shop</a>
+                        <a href="#">Subscription</a>
+                    </nav>
+                    <!-- Mobile Menu Button -->
+                    <div class="md:hidden text-gray-700 focus:outline-none">
+                        <a href="#" class="toggle-button">
+                            <i class="fa-solid fa-bars"></i>
+                        </a>
+                    </div>
+                    <!-- Mobile Nav -->
+                    <nav id="mobile-menu"
+                        class="fixed top-0 left-0 w-full h-full bg-white z-50 flex flex-col items-center justify-center space-y-6 text-lg font-semibold transition-transform duration-300 transform -translate-x-full md:hidden">
+                        <button id="mobile-menu-close" class="absolute top-6 right-6 text-2xl text-gray-700">
+                            <i class="fa-solid fa-xmark"></i>
+                        </button>
+                        <a href="#">About Us</a>
+                        <a href="#">Book Online</a>
+                        <a href="#">Weight Loss Programs</a>
+                        <a href="#">Real Patient Stories</a>
+                        <a href="#">Locations</a>
+                        <a href="#">Blog</a>
+                        <a href="#">Shop</a>
+                        <a href="#">Subscription</a>
+                    </nav>
+                </div>
+            </header>
+            <!--BG Objects-->
+            <!--cicle border position left-->
+            <div
+                class="absolute -left-10 inset-30 border-10 border-solid border-[#fff] rounded-full w-[200px] h-[200px] opacity-50 z-0">
+            </div>
+            <!--cicle border position right-->
+            <div
+                class="absolute -right-10 top-[20%] border-10 border-solid border-[#fff] rounded-full w-[200px] h-[200px] opacity-50 z-0">
+            </div>
+
+
+            <!--HeroContent-->
+            <div class="container mx-auto p-8 hero-section">
+                <div class="flex flex-col md:flex-row space-y-4 md:space-y-0 md:space-x-4 gap-4">
+                    <div class="col-title w-full md:w-1/3 z-10">
+                        <h1 class="heading">Chicago's <span class="text-primary">Free</span> Medical Check-Up and Weight
+                            Loss
+                            Consultation</h1>
+                    </div>
+
+                    <div class="counter w-full md:w-[40%] bg-white/80 rounded-2xl p-8 text-center z-10">
+                        <p class="title">You offer ends in:</p>
+
+                        <div class="countdown-container flex justify-around">
+                            <div>
+                                <p>Days</p>
+                                <span id="days"></span>
+                            </div>
+                            <div>
+                                <p>Hours</p>
+                                <span id="hours"></span>
+                            </div>
+                            <div>
+
+                                <p>Minutes</p>
+                                <span id="minutes"></span>
+                            </div>
+                            <div>
+
+                                <p>Seconds</p>
+                                <span id="seconds"></span>
+                            </div>
+                        </div>
+                    </div>
+
+
+                </div>
+
+                <div class="w-full pt-5 z-10 md:w-1/3">
+                    <p>Limited spots available due to the Physicians schedule and the high demand for service. No credit
+                        card or insurance required.</p>
+                    <button class="bg-primary button">Book my appointment</button>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="section-2" class="bg-primary py-20 text-center relative overflow-hidden">
+            <!--cicle border position left-->
+            <div id="circle1"
+                class="absolute left-10 inset-30 border-20 border-solid border-[#fff] rounded-full w-[140px] h-[140px] opacity-10 z-0">
+            </div>
+            <!--cicle border position right-->
+            <div id="circle2"
+                class="absolute -right-10 top-10 border-10 border-solid border-[#fff] rounded-full w-[200px] h-[200px] opacity-10 z-0">
+            </div>
+
+            <div class="container mx-auto p-8 flex flex-col md:flex-row gap-10 relative z-10">
+                <!--Icon Box 1-->
+                <div class="icon-box bg-white p-6 rounded-xl w-full md:w-1/4 text-center flex flex-col gap-4">
+                    <div class="flex items-center justify-cente">
+                        <img src="./images/briefcase.png" class="mx-auto" />
+                    </div>
+                    <h2 class="text-3xl lg:text-5xl">10<span class="text-gray-400">+</span></h2>
+                    <p>years in business</p>
+                </div>
+
+                <!--Icon Box 2-->
+                <div class="icon-box bg-white p-6 rounded-xl w-full md:w-1/4 text-center flex flex-col gap-4">
+                    <div class="flex items-center justify-cente">
+                        <img src="./images/smile.png" class="mx-auto" />
+                    </div>
+                    <h2 class="text-3xl lg:text-5xl">2000<span class="text-gray-400">+</span></h2>
+                    <p>positive reviews</p>
+                </div>
+
+                <!--Icon Box-->
+                <div class="icon-box bg-white p-6 rounded-xl w-full md:w-1/4 text-center flex flex-col gap-4">
+                    <div class="flex items-center justify-cente">
+                        <img src="./images/message-circle.png" class="mx-auto" />
+                    </div>
+                    <h2 class="text-3xl lg:text-5xl">15.000<span class="text-gray-400">+</span></h2>
+                    <p>satisfied clients</p>
+                </div>
+
+                <!--Icon Box-->
+                <div class="icon-box bg-white p-6 rounded-xl w-full md:w-1/4 text-center flex flex-col gap-4">
+                    <div class="flex items-center justify-cente">
+                        <img src="./images/activity.png" class="mx-auto" />
+                    </div>
+                    <h2 class="text-3xl lg:text-5xl">Many<span class="text-gray-400">+</span></h2>
+                    <p>nurses and physician assistants on staff</p>
+                </div>
+            </div>
+            <button class="bg-accent relative z-10 button">Book my appointment</button>
+        </section>
+
+        <!--Section3-->
+        <section id="section-3" class="bg-secondary py-6 relative overflow-hidden text-white">
+            <!--cicle border position left-->
+            <div id="circle1"
+                class="absolute left-10 inset-30 border-20 border-solid border-[#fff] rounded-full w-[140px] h-[140px] opacity-10 z-0">
+            </div>
+            <!--cicle border position right-->
+            <div id="circle2"
+                class="absolute -right-10 top-10 border-10 border-solid border-[#fff] rounded-full w-[200px] h-[200px] opacity-10 z-0">
+            </div>
+
+            <div class="container mx-auto p-8 flex flex-col md:flex-row gap-10 relative z-10 items-center">
+                <div class="w-full md:w-1/2">
+                    <h1>Who Is The Consultation For?</h1>
+                    <p class="pb-5">Chicago’s free medical check-up and weight loss consultation is for Chicago
+                        residents who
+                        are looking to lose weight so they can live a long, vibrant and healthy life, while looking good
+                        and not
+                        breaking the bank.</p>
+                    <h1>How Does It Work?</h1>
+                    <p class="scroll-pb-1.5">In this exam a certified nurse or physician will do various tests to check
+                        your
+                        overall health level and find which easy-to-do physician-supervised weight loss program will
+                        work best
+                        for you.</p>
+                    <button class="bg-primary relative z-10">Book my appointment</button>
+                </div>
+                <div class="w-full md:w-1/2">
+                    <img src="./images/girl.png" />
+                </div>
+            </div>
+
+        </section>
+
+        <!--Section4-->
+        <section id="section-4" class="text-center bg-[#fff]">
+
+            <div class="container mx-auto pt-15 relative z-10 px-8">
+                <h1>We Can Help You</h1>
+                <div class="w-full md:w-[80%] mx-auto">
+                    <p>For those of us who struggle with our weight
+                        it’s easy to lose hope. We have seen so many tricks, gimmicks and weight loss programs that
+                        simply do
+                        not work for us.
+                        They want us to eat like a pigeon, avoid all the things we love to eat and work out till we cry.
+                        We are
+                        here to tell you that it doesn’t have to be that way. There is hope! Technology has advanced
+                        rapidly in
+                        recent years and now, with proper guidance... </p>
+                    <p>You can join the ranks of our over 15,000 satisfied clients who have lost weight, regained their
+                        confidence and are living happy exuberant lives with their family. They did this without:
+                        breaking the
+                        bank, sweating buckets in intense workout programs, and most importantly, without giving up
+                        ice-cream,
+                        bread, pizza, doughnuts and all their favorite foods.</p>
+                </div>
+                <button class="bg-primary relative z-10 button">Book my appointment</button>
+                <p class="flex justify-center items-center">
+                    <img src="./images/MaskGroup.png" />
+                </p>
+            </div>
+        </section>
+
+        <!--Section5-->
+        <section id="section-5" class="py-5 bg-[#f9f9f9] overflow-hidden relative">
+            <!--cicle border position left-->
+            <div id="circle1"
+                class="absolute left-10 inset-30 border-20 border-solid border-gray-400 rounded-full w-[140px] h-[140px] opacity-10 z-0">
+            </div>
+            <!--cicle border position right-->
+            <div id="circle2"
+                class="absolute -right-10 top-10 border-10 border-solid border-gray-400 rounded-full w-[200px] h-[200px] opacity-10 z-0">
+            </div>
+
+            <div class="container mx-auto py-8 relative z-10">
+                <h1 class="text-center">What You’ll Get At Your <span class="text-primary">Free</span> Consultation</h1>
+                <div class="container w-[70%] mx-auto p-8 flex flex-col md:flex-row gap-10 relative z-10 items-center">
+                    <div class="w-full md:w-1/2 bg-white p-6 rounded-2xl">
+                        <h3 class="text-secondary border-b-1 border-primary p-4">Body Mass Index</h3>
+                        <ul class="list-disc">
+                            <li>Complete understanding of your body composition</li>
+                            <li>A clear view of your weight loss goals</li>
+                            <li>Clear data to help you make an informed decision about your health</li>
+                        </ul>
+                    </div>
+                    <div class="w-full md:w-1/2 bg-white p-6 rounded-2xl">
+                        <h3 class="text-primary border-b-1 border-secondary p-4">Vital Signs Check</h3>
+                        <ul class="list-disc">
+                            <li>Body temperature</li>
+                            <li>Pulse rate, heart's rate, rhythm and regularity</li>
+                            <li>Breathing rate</li>
+                            <li>Blood pressure</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="flex justify-center items-center">
+                    <button class="bg-primary relative z-10 button">Book my appointment</button>
+                </div>
+
+
+            </div>
+        </section>
+
+        <!--Section6-->
+        <section id="section-4" class="bg-[#fff]">
+
+            <div class="container mx-auto pt-15 relative z-10 px-8">
+                <h1>Frequently Asked Questions</h1>
+                <div class="container mx-auto py-8 relative">
+                    <div class="accordion-item mb-2 border-b border-gray-200 p-2 bg-gray-100 rounded-lg shadow-md">
+                        <button
+                            class="accordion-header w-full flex justify-between items-center p-4 text-left font-semibold text-gray-700 hover:bg-gray-100 transition-colors duration-200"
+                            data-collapse="content-1">
+                            What is an accordion FAQ?
+                            <span class="transform transition-transform duration-300">
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2"
+                                    stroke="currentColor" class="w-5 h-5">
+                                    <path stroke-linecap="round" stroke-linejoin="round"
+                                        d="M19.5 8.25l-7.5 7.5-7.5-7.5" />
+                                </svg>
+                            </span>
+                        </button>
+                        <div id="content-1"
+                            class="accordion-content overflow-hidden max-h-0 transition-all duration-300 ease-in-out">
+                            <div class="p-4 pt-0 text-gray-600">
+                                <p>An accordion FAQ is a user interface element that displays a list of questions and
+                                    answers in a
+                                    collapsible format. Users can click on a question to reveal the corresponding
+                                    answer, and click
+                                    again to hide it. This is a great way to save space on a web page.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!--Accordion Item-->
+                    <div class="accordion-item mb-2 border-b border-gray-200 p-2 bg-gray-100 rounded-lg shadow-md">
+                        <button
+                            class="accordion-header w-full flex justify-between items-center p-4 text-left font-semibold text-gray-700 hover:bg-gray-100 transition-colors duration-200"
+                            data-collapse="content-2">
+                            Why should I use an accordion FAQ?
+                            <span class="transform transition-transform duration-300">
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2"
+                                    stroke="currentColor" class="w-5 h-5">
+                                    <path stroke-linecap="round" stroke-linejoin="round"
+                                        d="M19.5 8.25l-7.5 7.5-7.5-7.5" />
+                                </svg>
+                            </span>
+                        </button>
+                        <div id="content-2"
+                            class="accordion-content overflow-hidden max-h-0 transition-all duration-300 ease-in-out">
+                            <div class="p-4 pt-0 text-gray-600">
+                                <p>Accordion FAQs are useful for organizing large amounts of information in a clean and
+                                    compact
+                                    way. They can improve the user experience by preventing information overload and
+                                    making it
+                                    easier for users to find the information they need.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!--Accordion Item-->
+                    <div class="accordion-item mb-2 border-b border-gray-200 p-2 bg-gray-100 rounded-lg shadow-md">
+                        <button
+                            class="accordion-header w-full flex justify-between items-center p-4 text-left font-semibold text-gray-700 hover:bg-gray-100 transition-colors duration-200"
+                            data-collapse="content-2">
+                            Why should I use an accordion FAQ?
+                            <span class="transform transition-transform duration-300">
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2"
+                                    stroke="currentColor" class="w-5 h-5">
+                                    <path stroke-linecap="round" stroke-linejoin="round"
+                                        d="M19.5 8.25l-7.5 7.5-7.5-7.5" />
+                                </svg>
+                            </span>
+                        </button>
+                        <div id="content-2"
+                            class="accordion-content overflow-hidden max-h-0 transition-all duration-300 ease-in-out">
+                            <div class="p-4 pt-0 text-gray-600">
+                                <p>Accordion FAQs are useful for organizing large amounts of information in a clean and
+                                    compact
+                                    way. They can improve the user experience by preventing information overload and
+                                    making it
+                                    easier for users to find the information they need.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-light-gray p-4 text-center">
+        <div class="container mx-auto px-8 py-12">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-left">
+                <div>
+                    <img src="images/logo.png" alt="Logo" class="h-10 w-auto mb-4">
+                    <p class="text-sm">A Better Weigh Medical Weight Loss Center offers a weight loss program dedicated
+                        to
+                        helping you achieve long term weight loss success with the use of FDA approved medication.</p>
+                    <p class="mt-4 text-sm"><span class="text-primary"><i class="fas fa-map-pin"></i></span>
+                        <strong>Office:</strong> 1931 W 95th Streeet Chicago IL, 60643
+                    </p>
+                    <p class="text-sm"><span class="text-primary"><i class="fas fa-phone"></i></span>
+                        <strong>Phone:</strong>
+                        773-496-4222
+                    </p>
+                </div>
+                <div>
+                    <h4 class="mb-3">Company</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="hover:text-primary">About Us</a></li>
+                        <li><a href="#" class="hover:text-primary">Locations</a></li>
+                        <li><a href="#" class="hover:text-primary">Blog</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="mb-3">Programs</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="hover:text-primary">Weight Loss</a></li>
+                        <li><a href="#" class="hover:text-primary">Real Patient Stories</a></li>
+                        <li><a href="#" class="hover:text-primary">Book Online</a></li>
+                    </ul>
+                </div>
+
+            </div>
+            <div
+                class="mt-8 border-t border-gray-300 pt-6 flex flex-col md:flex-row items-center justify-between text-sm">
+                <div class="flex gap-4">
+                    <a href="#" aria-label="Facebook"
+                        class="rounded-full bg-primary text-white w-7 h-7 flex items-center justify-center hover:bg-blue-700 transition-colors duration-200">
+                        <i class="fa-brands fa-facebook-f"></i>
+                    </a>
+                    <a href="#" aria-label="Facebook"
+                        class="rounded-full bg-primary text-white w-7 h-7 flex items-center justify-center hover:bg-blue-700 transition-colors duration-200">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+                    <a href="#" aria-label="Facebook"
+                        class="rounded-full bg-primary text-white w-7 h-7 flex items-center justify-center hover:bg-blue-700 transition-colors duration-200">
+                        <i class="fa-brands fa-x-twitter"></i>
+                    </a>
+
+                </div>
+                <div class="flex gap-4">
+                    <p>
+                        Copyright by A Better Weigh Inc. All rights reserved.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="./script.js"></script>
+</body>
+
+</html>

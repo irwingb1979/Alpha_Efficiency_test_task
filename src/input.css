@@ -1,0 +1,119 @@
+@import "tailwindcss";
+
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+@theme {
+  --color-primary: #cf78c2;
+  --color-secondary:#85c2ef;
+  --color-accent:#f9d949;
+  --font-body: 'Montserrat', sans-serif;
+  --font-heading: 'Libre Baskerville', serif;
+  --text-body-color: #333;
+  --font-size-base: 16px;
+  --font-size-nav: 14px;
+  --color-light-gray: #f9f9f9;
+}
+
+body {
+  font-family: var(--font-body);
+  font-size: var(--font-size-base);
+  color: var(--text-body-color);
+  line-height: 1.6;
+  background:var(--color-light-gray)
+}
+h1 {
+  font-size: 2.5rem;
+  font-family: var(--font-heading);
+}
+p {
+  line-height: 2rem;
+  margin-bottom: 1rem;
+}
+nav {
+  font-size: var(--font-size-nav);
+}
+
+nav a {
+  font-size: var(--font-size-nav);
+}
+
+nav a:hover  {
+  color:var(--color-primary);
+}
+
+.heading {
+  font-size:44px;
+  font-family: var(--font-heading);
+  line-height: 3.5rem;
+  font-weight: 400;
+}
+
+.button {
+  padding:.5rem 1rem;
+  border-radius:.3rem;
+  color:white;
+  margin:1rem 0;
+  cursor:pointer;
+  transition: all .3s ease;
+}
+.button:hover {
+  filter:brightness(1.1);
+}
+.counter .title {
+  margin-bottom:2rem;
+}
+.countdown-container p {
+  color:var(--color-secondary);
+  text-transform: uppercase;
+  margin-bottom: 1rem;
+}
+.countdown-container span {
+  font-size: 2rem;
+}
+
+#hero::before {
+  background: var(--color-accent);
+  content:'';
+  width:40%;
+  height:100%;
+  position:absolute;
+  right:0;
+  top:0;
+  z-index: -1;
+  border-top-left-radius: 20px;
+}
+/* @media (max-width:767px) {
+    #hero::before {
+        z-index: -1;
+    }
+} */
+h3 {
+  font-size: 1.5rem;
+  font-family: var(--font-heading);
+  margin-bottom: 1rem;
+}
+ul li {
+  @apply 
+    pb-5
+}
+.accordion-header {
+  @apply text-[#333]
+}
+.accordion-item {
+  @apply mb-6
+}
+.accordion-item .accordion-header svg { color:var(--color-primary) }
+.accordion-item button {
+  margin:5px;
+}
+.accordion-item button:hover {
+  background: transparent;
+}
+footer h4 {
+  font-family: var(--font-heading);
+  font-size: 1.5rem;
+}
+z-index-top {
+  z-index: 99999;
+}
