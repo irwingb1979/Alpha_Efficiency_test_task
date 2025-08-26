@@ -83,11 +83,23 @@ nav a:hover  {
   z-index: -1;
   border-top-left-radius: 20px;
 }
-/* @media (max-width:767px) {
-    #hero::before {
-        z-index: -1;
-    }
-} */
+
+.counter {
+    position: relative;
+}
+
+.counter::before {
+    content:'';
+    background: var(--color-accent);
+    width: 30%;
+    height: 100%;
+    position: absolute;
+    right: 0;
+    top:0;
+    filter: blur(20px);
+    z-index: -1;
+}
+
 h3 {
   font-size: 1.5rem;
   font-family: var(--font-heading);

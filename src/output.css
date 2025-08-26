@@ -541,9 +541,6 @@
   .pt-6 {
     padding-top: calc(var(--spacing) * 6);
   }
-  .pt-8 {
-    padding-top: calc(var(--spacing) * 8);
-  }
   .pt-15 {
     padding-top: calc(var(--spacing) * 15);
   }
@@ -792,6 +789,20 @@ nav a:hover {
   top: 0;
   z-index: -1;
   border-top-left-radius: 20px;
+}
+.counter {
+  position: relative;
+}
+.counter::before {
+  content: '';
+  background: var(--color-accent);
+  width: 30%;
+  height: 100%;
+  position: absolute;
+  right: 0;
+  top: 0;
+  filter: blur(20px);
+  z-index: -1;
 }
 h3 {
   font-size: 1.5rem;
